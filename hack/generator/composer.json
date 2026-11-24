@@ -1,0 +1,10 @@
+{
+    "name": "aquasecurity/go-composer-version-generator",
+    "description": "Generates test cases for go-composer-version with composer/semver",
+    "type": "project",
+    "license": "Apache-2.0",
+    "require": {
+        "php": ">=7.4",
+        "composer/semver": "3.6.0"
+    }
+}
